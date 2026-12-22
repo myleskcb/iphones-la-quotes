@@ -16,6 +16,21 @@ If the device qualifies, the shop returns an estimate in USD with a link to cont
 
 Add `https://iphones.la/api/mcp` as a remote MCP server using Streamable HTTP with no authentication. The endpoint is for MCP clients. Use [the web estimator](https://iphones.la/sell) for a browser quote.
 
+### ChatGPT desktop and Codex
+
+This is an optional, self-installed source for clients that support custom plugin marketplaces. It does not give other ChatGPT users automatic access. With a recent Codex CLI, add the source and install the plugin.
+
+```sh
+codex plugin marketplace add myleskcb/iphones-la-quotes
+codex plugin add iphones-la@iphones-la-plugins
+```
+
+Restart the desktop app, check the iPhones.LA source in the Plugins directory and try a fresh conversation. Workspace policies may limit custom sources. [OpenAI’s marketplace setup guide](https://developers.openai.com/plugins/build/plugins) describes client support.
+
+### Claude
+
+If your account supports custom connectors, add the remote server URL above in connector settings. Choose iPhones.LA in a new conversation and allow the requested read-only calls. You can review the connected tools before using them.
+
 ### Gemini CLI
 
 ```sh

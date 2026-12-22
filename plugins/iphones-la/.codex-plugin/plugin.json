@@ -1,0 +1,45 @@
+{
+  "name": "iphones-la",
+  "version": "1.0.0",
+  "description": "Get a US cash estimate for an iPhone or iPad, compare trade-in options, check local service and browse current inventory.",
+  "author": {
+    "name": "iPhones.LA",
+    "url": "https://iphones.la/"
+  },
+  "homepage": "https://iphones.la/",
+  "keywords": [
+    "iPhone",
+    "iPad",
+    "buyback",
+    "trade-in",
+    "used devices",
+    "cotización",
+    "Long Beach"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "iPhones.LA",
+    "shortDescription": "Get a device cash estimate",
+    "longDescription": "Selling an iPhone or iPad in the United States? iPhones.LA asks about model, storage, carrier lock when relevant and condition, one question at a time. Get an estimate in USD before inspection and continue on the shop website. You can also check handoff options by US ZIP code, look up eligible models, browse current listings or compare trade-in credit.\n\nCash estimates, trade-ins and retail purchases are US only. International wholesale buyers can inquire about stock. No orders, appointments or payments are completed in chat.",
+    "developerName": "iPhones.LA",
+    "category": "Shopping",
+    "capabilities": [
+      "Cash estimates",
+      "Trade-in estimates",
+      "Inventory search",
+      "US ZIP code lookup",
+      "Device eligibility"
+    ],
+    "websiteURL": "https://iphones.la/",
+    "supportURL": "https://iphones.la/Contact",
+    "privacyPolicyURL": "https://iphones.la/privacy",
+    "termsOfServiceURL": "https://iphones.la/terms",
+    "defaultPrompt": [
+      "What would iPhones.LA pay for my iPhone in the US?",
+      "¿Cuánto me darían por mi iPad en Estados Unidos?",
+      "Which used iPhones are available for $500 or less in the US?"
+    ],
+    "composerIcon": "./assets/iphones-la.png",
+    "logo": "./assets/iphones-la.png"
+  }
+}

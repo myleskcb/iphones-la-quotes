@@ -1,0 +1,12 @@
+{
+  "name": "iphones-la-plugins",
+  "interface": {"displayName": "iPhones.LA"},
+  "plugins": [
+    {
+      "name": "iphones-la",
+      "source": {"source": "local", "path": "./plugins/iphones-la"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Shopping"
+    }
+  ]
+}

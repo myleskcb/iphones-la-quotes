@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "iphones-la": {
+      "url": "https://iphones.la/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}
