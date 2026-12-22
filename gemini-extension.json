@@ -1,0 +1,11 @@
+{
+  "name": "iphones-la",
+  "version": "1.0.0",
+  "description": "Get US iPhone and iPad cash estimates, check trade-ins, browse inventory and find service by ZIP code.",
+  "mcpServers": {
+    "iphones-la": {
+      "type": "http",
+      "url": "https://iphones.la/api/mcp"
+    }
+  }
+}

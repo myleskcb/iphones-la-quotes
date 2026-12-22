@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "iphones-la",
+  "displayName": "iPhones.LA",
+  "version": "1.0.0",
+  "description": "Check US iPhone and iPad cash estimates, trade-ins, current inventory and local service by ZIP code.",
+  "logo": "assets/iphones-la.png",
+  "author": {"name": "iPhones.LA", "url": "https://iphones.la/"},
+  "suggestedPrompts": [
+    "I’m in the US. What would iPhones.LA pay for an iPhone 15 Pro?",
+    "¿Puedo venderle mi iPad a iPhones.LA por correo desde el código postal 75201?",
+    "Which iPhones are available at iPhones.LA for under $600?"
+  ]
+}

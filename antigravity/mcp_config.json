@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "iphones-la": {
+      "serverUrl": "https://iphones.la/api/mcp"
+    }
+  }
+}
