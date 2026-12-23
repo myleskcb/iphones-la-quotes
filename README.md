@@ -1,5 +1,7 @@
 # iPhones.LA
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-myleskcb-iphones-la-quotes-802ebe59/badge.svg)](https://www.tensorblock.co/mcp/servers/github-myleskcb-iphones-la-quotes-802ebe59)
+
 Ask how much [iPhones.LA](https://iphones.la/) would pay for a used iPhone or iPad in the US. The connector gets live estimates from the shop and can check trade-in options, inventory and local coverage. Inspection confirms the final amount.
 
 ## Try a conversation
