@@ -12,6 +12,8 @@ The assistant can ask about storage, carrier lock and condition one question at 
 
 If the device qualifies, the shop returns an estimate in USD with a link to continue on iPhones.LA. A quote does not reserve a device or book an appointment.
 
+[Watch the quote walkthrough](review/iphones-la-walkthrough.mp4) (1 min 43 sec). This replay shows sample requests and live results from the installed Codex plugin on December 23, 2026. Prices and inventory change.
+
 ## Connect
 
 Add `https://iphones.la/api/mcp` as a remote MCP server using Streamable HTTP with no authentication. The endpoint is for MCP clients. Use [the web estimator](https://iphones.la/sell) for a browser quote.
